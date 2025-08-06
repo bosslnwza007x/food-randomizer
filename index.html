@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สุ่มอาหารวันนี้กินอะไรดี?</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      background-color: #fffce8;
+      padding: 50px;
+    }
+    h1 {
+      color: #d35400;
+    }
+    button {
+      font-size: 1.2em;
+      padding: 10px 20px;
+      background-color: #ffa502;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #ff6348;
+      color: white;
+    }
+    #result {
+      margin-top: 30px;
+      font-size: 2em;
+      color: #2d3436;
+    }
+  </style>
+</head>
+<body>
+  <h1>🍜 สุ่มอาหารวันนี้กินอะไรดี?</h1>
+  <button onclick="randomFood()">สุ่มเลย!</button>
+  <div id="result"></div>
+
+  <script>
+    const foods = [
+      "ข้าวมันไก่", "ส้มตำ", "ผัดไทย", "ก๋วยเตี๋ยว",
+      "ชาบู", "หมูกระทะ", "เบอร์เกอร์", "ข้าวไข่เจียว",
+      "พิซซ่า", "ข้าวขาหมู"
+    ];
+
+    function randomFood() {
+      const randomIndex = Math.floor(Math.random() * foods.length);
+      const result = foods[randomIndex];
+      document.getElementById("result").innerText = "วันนี้กิน: " + result;
+    }
+  </script>
+</body>
+</html>
